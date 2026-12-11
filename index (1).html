@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rangoli Rack – Art & Craft Supplies, Kits & Handmade Gifts</title>
+  <meta name="description" content="Shop paints, yarn, clay, DIY kits and handmade decor. Rangoli Rack is your colourful corner for everything art and craft." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    🎨 Free shipping on orders above ₹999 &nbsp;•&nbsp; Use code <strong>CRAFTY10</strong> for 10% off your first kit
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark">🖌️</span>
+        <span>Rangoli<em>Rack</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#shop">Shop</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">
+          ♥ <span class="badge" id="wishCount">0</span>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          🛒 <span class="badge" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="pill">✨ New: Winter Craft Collection</span>
+          <h1>Make something <span class="squiggle">beautiful</span> with your own hands.</h1>
+          <p>Premium paints, soft yarns, air-dry clay and ready-to-make DIY kits – everything you need to turn a lazy weekend into a masterpiece.</p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn btn-primary">Shop Now</a>
+            <a href="#workshops" class="btn btn-ghost">Join a Workshop</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong data-count="12000">0</strong><span>Happy crafters</span></li>
+            <li><strong data-count="850">0</strong><span>Products</span></li>
+            <li><strong data-count="4.9" data-decimal="1">0</strong><span>Avg. rating</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-card c1"><span>🎨</span></div>
+          <div class="art-card c2"><span>🧶</span></div>
+          <div class="art-card c3"><span>✂️</span></div>
+          <div class="art-card c4"><span>🏺</span></div>
+          <div class="art-card c5"><span>🖍️</span></div>
+          <div class="hero-circle"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Watercolours</span><span>★</span><span>Macramé</span><span>★</span><span>Clay Art</span><span>★</span><span>Embroidery</span><span>★</span><span>Resin Art</span><span>★</span><span>Calligraphy</span><span>★</span><span>Origami</span><span>★</span>
+        <span>Watercolours</span><span>★</span><span>Macramé</span><span>★</span><span>Clay Art</span><span>★</span><span>Embroidery</span><span>★</span><span>Resin Art</span><span>★</span><span>Calligraphy</span><span>★</span><span>Origami</span><span>★</span>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Browse by passion</span>
+          <h2>Find your creative corner</h2>
+        </div>
+        <div class="cat-grid">
+          <button class="cat-card reveal" data-cat="painting" style="--c:#ff8fa3"><span>🎨</span><h3>Painting</h3><p>Acrylics, brushes & canvases</p></button>
+          <button class="cat-card reveal" data-cat="yarn" style="--c:#ffb347"><span>🧶</span><h3>Yarn & Fibre</h3><p>Knit, crochet & macramé</p></button>
+          <button class="cat-card reveal" data-cat="clay" style="--c:#7bd3c1"><span>🏺</span><h3>Clay & Resin</h3><p>Sculpt, mould & shine</p></button>
+          <button class="cat-card reveal" data-cat="paper" style="--c:#a78bfa"><span>📜</span><h3>Paper Craft</h3><p>Origami, quilling & cards</p></button>
+          <button class="cat-card reveal" data-cat="kits" style="--c:#6ec1ff"><span>🎁</span><h3>DIY Kits</h3><p>Everything in one box</p></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="section section-alt" id="shop">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Handpicked for you</span>
+          <h2>Our crafty bestsellers</h2>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filters" id="filters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="painting">Painting</button>
+            <button class="chip" data-filter="yarn">Yarn & Fibre</button>
+            <button class="chip" data-filter="clay">Clay & Resin</button>
+            <button class="chip" data-filter="paper">Paper</button>
+            <button class="chip" data-filter="kits">DIY Kits</button>
+          </div>
+          <div class="controls">
+            <input type="search" id="searchInput" placeholder="Search supplies…" aria-label="Search products" />
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty hidden" id="emptyState">😕 No supplies match your search. Try something else!</p>
+      </div>
+    </section>
+
+    <!-- Promo banner -->
+    <section class="promo">
+      <div class="container promo-inner reveal">
+        <div>
+          <span class="eyebrow light">Limited time</span>
+          <h2>Festive Gift Hampers – up to 30% off</h2>
+          <p>Curated craft boxes, wrapped and ready to gift. Offer ends in:</p>
+          <div class="countdown" id="countdown">
+            <div><b id="cdD">00</b><small>Days</small></div>
+            <div><b id="cdH">00</b><small>Hours</small></div>
+            <div><b id="cdM">00</b><small>Mins</small></div>
+            <div><b id="cdS">00</b><small>Secs</small></div>
+          </div>
+          <a href="#shop" class="btn btn-light" data-cat-link="kits">Shop Hampers</a>
+        </div>
+        <div class="promo-art">🎁</div>
+      </div>
+    </section>
+
+    <!-- Workshops -->
+    <section class="section" id="workshops">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Learn & create</span>
+          <h2>Weekend workshops</h2>
+        </div>
+        <div class="workshop-grid">
+          <article class="workshop reveal" style="--c:#ffd6e0">
+            <div class="w-emoji">🖼️</div>
+            <h3>Madhubani Painting</h3>
+            <p>Learn traditional motifs and natural-dye techniques.</p>
+            <div class="w-meta"><span>📅 Sat, 10 AM</span><span>⏱ 3 hrs</span><span>₹799</span></div>
+            <button class="btn btn-small" data-book="Madhubani Painting">Book a seat</button>
+          </article>
+          <article class="workshop reveal" style="--c:#d8f3ec">
+            <div class="w-emoji">🏺</div>
+            <h3>Pottery for Beginners</h3>
+            <p>Hands-on wheel and hand-building session. Clay provided!</p>
+            <div class="w-meta"><span>📅 Sun, 11 AM</span><span>⏱ 2.5 hrs</span><span>₹999</span></div>
+            <button class="btn btn-small" data-book="Pottery for Beginners">Book a seat</button>
+          </article>
+          <article class="workshop reveal" style="--c:#fff0cf">
+            <div class="w-emoji">🧵</div>
+            <h3>Macramé Wall Hangings</h3>
+            <p>Knots, patterns and a boho piece to take home.</p>
+            <div class="w-meta"><span>📅 Sat, 4 PM</span><span>⏱ 2 hrs</span><span>₹649</span></div>
+            <button class="btn btn-small" data-book="Macramé Wall Hangings">Book a seat</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section section-alt">
+      <div class="container features">
+        <div class="feature reveal"><span>🚚</span><h4>Fast delivery</h4><p>Pan-India shipping in 3–5 days.</p></div>
+        <div class="feature reveal"><span>🌿</span><h4>Eco-friendly</h4><p>Non-toxic, sustainable materials.</p></div>
+        <div class="feature reveal"><span>💯</span><h4>Quality checked</h4><p>Artist-tested before it ships.</p></div>
+        <div class="feature reveal"><span>↩️</span><h4>Easy returns</h4><p>7-day no-questions returns.</p></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Loved by crafters</span>
+          <h2>What our community says</h2>
+        </div>
+        <div class="slider reveal" id="slider">
+          <div class="slides" id="slides">
+            <blockquote class="slide">
+              <p>“The watercolour set is unbelievably smooth. My daughter and I spent the whole Sunday painting!”</p>
+              <footer>— Ananya, Delhi ⭐⭐⭐⭐⭐</footer>
+            </blockquote>
+            <blockquote class="slide">
+              <p>“Ordered the macramé kit as a gift. Packaging was gorgeous and the instructions were so clear.”</p>
+              <footer>— Rohan, Noida ⭐⭐⭐⭐⭐</footer>
+            </blockquote>
+            <blockquote class="slide">
+              <p>“Best air-dry clay I've used. No cracks, great finish. Will definitely reorder.”</p>
+              <footer>— Meera, Jaipur ⭐⭐⭐⭐⭐</footer>
+            </blockquote>
+          </div>
+          <div class="dots" id="dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contact">
+      <div class="container reveal">
+        <h2>Join the Crafty Club 💌</h2>
+        <p>Weekly tutorials, free printables & exclusive discounts. No spam, just sparkle.</p>
+        <form id="newsForm" class="news-form" novalidate>
+          <input type="email" id="newsEmail" placeholder="Enter your email" required />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <small id="newsMsg" class="news-msg"></small>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo light"><span class="logo-mark">🖌️</span><span>Rangoli<em>Rack</em></span></a>
+        <p>Colourful supplies and handmade joy, delivered to your doorstep.</p>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a href="#shop">Painting</a><a href="#shop">Yarn & Fibre</a><a href="#shop">Clay & Resin</a><a href="#shop">DIY Kits</a>
+      </div>
+      <div>
+        <h5>Help</h5>
+        <a href="#contact">Contact us</a><a href="#contact">Shipping</a><a href="#contact">Returns</a><a href="#contact">FAQs</a>
+      </div>
+      <div>
+        <h5>Follow</h5>
+        <a href="#home">Instagram</a><a href="#home">Pinterest</a><a href="#home">YouTube</a>
+      </div>
+    </div>
+    <div class="container copy">© <span id="year"></span> Rangoli Rack. Made with ♥ and a lot of glitter.</div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h3>Your Cart</h3>
+      <button class="close" data-close aria-label="Close cart">✕</button>
+    </div>
+    <div class="free-ship">
+      <small id="shipMsg"></small>
+      <div class="bar"><span id="shipBar"></span></div>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="promo-row">
+        <input type="text" id="couponInput" placeholder="Coupon code" />
+        <button class="btn btn-small" id="applyCoupon">Apply</button>
+      </div>
+      <div class="totals">
+        <div><span>Subtotal</span><span id="subTotal">₹0</span></div>
+        <div id="discRow" class="hidden"><span>Discount (10%)</span><span id="discAmt">-₹0</span></div>
+        <div class="grand"><span>Total</span><span id="grandTotal">₹0</span></div>
+      </div>
+      <button class="btn btn-primary full" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Wishlist drawer -->
+  <aside class="drawer" id="wishDrawer" aria-label="Wishlist">
+    <div class="drawer-head">
+      <h3>Wishlist ♥</h3>
+      <button class="close" data-close aria-label="Close wishlist">✕</button>
+    </div>
+    <div class="drawer-body" id="wishItems"></div>
+  </aside>
+
+  <!-- Quick view modal -->
+  <div class="modal" id="quickModal" role="dialog" aria-modal="true">
+    <div class="modal-box" id="quickBox"></div>
+  </div>
+
+  <!-- Checkout modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-box small">
+      <button class="close" data-close-modal aria-label="Close">✕</button>
+      <div id="checkoutContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
